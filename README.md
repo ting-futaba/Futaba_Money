@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-[查看 v0.17.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.17.0-beta.1)。本批涵蓋台美股持倉、交割、股利與損益。工程預覽僅提供更新說明，安裝請使用上方正式版。
+[查看 v0.18.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.18.0-beta.1)。本批涵蓋設定、加密備份與更新中心。工程預覽僅提供更新說明，安裝請使用上方正式版。
 
 ## 功能
 
