@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-[查看 v0.14.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.14.0-beta.1)。本批涵蓋今天頁、統計分析、分類預算與 JSON 月報。預覽僅提供開發進度說明，安裝請使用上方正式版。
+[查看 v0.15.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.15.0-beta.1)。本批涵蓋計畫頁、訂閱補記、固定排程和提醒。工程預覽僅提供更新說明，安裝請使用上方正式版。
 
 ## 功能
 
