@@ -10,6 +10,10 @@
 
 [下載 v0.9.2 APK](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.9.2)
 
+## 原生工程預覽
+
+[查看 v0.14.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.14.0-beta.1)。本批涵蓋今天頁、統計分析、分類預算與 JSON 月報。預覽僅提供開發進度說明，安裝請使用上方正式版。
+
 ## 功能
 
 - 收入、支出、轉帳、分類拆分、成員、日曆與交易明細。
