@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-[查看 v0.19.0-beta.1 更新說明](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.1)。本批改善小視窗記帳、輔助操作及當日交易讀取，並進行跨模組驗收。工程預覽僅提供更新說明，安裝請使用上方正式版。
+0.19 原生工程 Beta 已提供 Android 安裝檔。A53 實機驗收與完整舊帳本轉換仍待完成。 [下載 v0.19.0-beta.2](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.2)
 
 ## 功能
 
