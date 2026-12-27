@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-0.19 原生 Beta 修正底部導覽觸控區，已通過 Android 12L 模擬器兩次冷啟及底部五個按鈕的實際點按驗收。A53 實機仍待驗收。 [下載 v0.19.0-beta.4](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.4)
+0.19 原生 Beta 修正導覽畫面刷新。Android 12L 模擬器已核對兩次冷啟、底部五鍵及 34 個延伸操作的畫面結果。A53 實機仍待驗收。 [下載 v0.19.0-beta.5](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.5)
 
 ## 功能
 
