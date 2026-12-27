@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-0.19 原生 Beta 已修正啟動閃退，並通過 Android 12L 模擬器的冷啟動與首頁操作驗收。A53 實機與完整舊帳本轉換仍待驗收。 [下載 v0.19.0-beta.3](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.3)
+0.19 原生 Beta 修正底部導覽觸控區，已通過 Android 12L 模擬器兩次冷啟及底部五個按鈕的實際點按驗收。A53 實機仍待驗收。 [下載 v0.19.0-beta.4](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.4)
 
 ## 功能
 
