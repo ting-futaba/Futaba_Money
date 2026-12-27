@@ -12,7 +12,7 @@
 
 ## 原生工程預覽
 
-0.19 原生工程 Beta 已提供 Android 安裝檔。A53 實機驗收與完整舊帳本轉換仍待完成。 [下載 v0.19.0-beta.2](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.2)
+0.19 原生 Beta 已修正啟動閃退，並通過 Android 12L 模擬器的冷啟動與首頁操作驗收。A53 實機與完整舊帳本轉換仍待驗收。 [下載 v0.19.0-beta.3](https://github.com/ting-futaba/Futaba_Money/releases/tag/v0.19.0-beta.3)
 
 ## 功能
 
